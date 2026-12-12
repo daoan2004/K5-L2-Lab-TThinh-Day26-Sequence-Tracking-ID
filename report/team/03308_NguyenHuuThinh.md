@@ -3,8 +3,8 @@
 ## 1. Thông tin thành viên
 
 - Họ tên: Nguyễn Hữu Thịnh
-- MSSV: 03308
-- Email: 03308@users.noreply.github.com
+- MSSV: 2A202603308
+- Email: nguyenhuuthinh.tabu@gmail.com
 - STT trong nhóm (khớp `3.json`): 3
 - Khúc phụ trách (frame): 6–9
 - Vai trò trong nhóm: Giữ sổ ID
