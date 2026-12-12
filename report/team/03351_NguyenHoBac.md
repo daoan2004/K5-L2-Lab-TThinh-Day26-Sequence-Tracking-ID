@@ -3,7 +3,7 @@
 ## 1. Thông tin thành viên
 
 - Họ tên: Nguyễn Hồ Bắc
-- MSSV: 03351
+- MSSV: 2A202603351
 - Email: hobacnguyen2004@gmail.com
 - STT trong nhóm (khớp `6.json`): 6
 - Khúc phụ trách (frame): 17–24
