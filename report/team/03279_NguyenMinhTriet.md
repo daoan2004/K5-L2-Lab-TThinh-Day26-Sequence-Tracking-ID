@@ -4,7 +4,7 @@
 
 - Họ tên: Nguyễn Minh Triết
 - MSSV: 03279
-- Email: 03279@users.noreply.github.com
+- Email: benny.nee0512@gmail.com
 - STT trong nhóm (khớp `2.json`): 2
 - Khúc phụ trách (frame): 3–6
 - Vai trò trong nhóm: Giữ guideline
