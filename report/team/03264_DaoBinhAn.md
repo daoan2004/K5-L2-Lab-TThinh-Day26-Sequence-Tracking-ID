@@ -4,7 +4,7 @@
 
 - Họ tên: Đào Bình An
 - MSSV: 03264
-- Email: daoan2004@users.noreply.github.com
+- Email: daoan2004@gmail.com
 - STT trong nhóm (khớp `5.json`): 5
 - Khúc phụ trách (frame): 12–17
 - Vai trò trong nhóm: Kiểm hướng và kích thước
